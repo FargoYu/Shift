@@ -1,0 +1,267 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/characters/warlord/unarmed_idle.png" id="campaign_unarmed_idle"]
+[ext_resource type="Texture2D" path="res://assets/characters/warlord/hurt.png" id="campaign_hurt"]
+[ext_resource type="Texture2D" path="res://assets/characters/warlord/death.png" id="campaign_death"]
+[ext_resource type="Texture2D" path="res://assets/characters/warlord/stun_shield_idle.png" id="campaign_stun_shield_idle"]
+[ext_resource type="Texture2D" path="res://assets/characters/warlord/stun_shield_guard.png" id="campaign_stun_shield_guard"]
+[ext_resource type="Texture2D" path="res://assets/characters/warlord/stun_shield_skill.png" id="campaign_stun_shield_skill"]
+[ext_resource type="Texture2D" path="res://assets/characters/warlord/sword_idle.png" id="campaign_sword_idle"]
+[ext_resource type="Texture2D" path="res://assets/characters/warlord/sword_attack.png" id="campaign_sword_attack"]
+[ext_resource type="Texture2D" path="res://assets/characters/warlord/greatsword_idle.png" id="campaign_greatsword_idle"]
+[ext_resource type="Texture2D" path="res://assets/characters/warlord/greatsword_charged_idle.png" id="campaign_greatsword_charged_idle"]
+[ext_resource type="Texture2D" path="res://assets/characters/warlord/greatsword_attack.png" id="campaign_greatsword_attack"]
+
+[sub_resource type="AtlasTexture" id="campaign_unarmed_idle_0"]
+atlas = ExtResource("campaign_unarmed_idle")
+region = Rect2(0, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_unarmed_idle_1"]
+atlas = ExtResource("campaign_unarmed_idle")
+region = Rect2(112, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_unarmed_idle_2"]
+atlas = ExtResource("campaign_unarmed_idle")
+region = Rect2(224, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_unarmed_idle_3"]
+atlas = ExtResource("campaign_unarmed_idle")
+region = Rect2(336, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_unarmed_idle_4"]
+atlas = ExtResource("campaign_unarmed_idle")
+region = Rect2(448, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_hurt_0"]
+atlas = ExtResource("campaign_hurt")
+region = Rect2(0, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_hurt_1"]
+atlas = ExtResource("campaign_hurt")
+region = Rect2(112, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_hurt_2"]
+atlas = ExtResource("campaign_hurt")
+region = Rect2(224, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_hurt_3"]
+atlas = ExtResource("campaign_hurt")
+region = Rect2(336, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_hurt_4"]
+atlas = ExtResource("campaign_hurt")
+region = Rect2(448, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_death_0"]
+atlas = ExtResource("campaign_death")
+region = Rect2(0, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_death_1"]
+atlas = ExtResource("campaign_death")
+region = Rect2(112, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_death_2"]
+atlas = ExtResource("campaign_death")
+region = Rect2(224, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_death_3"]
+atlas = ExtResource("campaign_death")
+region = Rect2(336, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_death_4"]
+atlas = ExtResource("campaign_death")
+region = Rect2(448, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_death_5"]
+atlas = ExtResource("campaign_death")
+region = Rect2(560, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_death_6"]
+atlas = ExtResource("campaign_death")
+region = Rect2(672, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_death_7"]
+atlas = ExtResource("campaign_death")
+region = Rect2(784, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_death_8"]
+atlas = ExtResource("campaign_death")
+region = Rect2(896, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_death_9"]
+atlas = ExtResource("campaign_death")
+region = Rect2(1008, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_idle_0"]
+atlas = ExtResource("campaign_stun_shield_idle")
+region = Rect2(0, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_idle_1"]
+atlas = ExtResource("campaign_stun_shield_idle")
+region = Rect2(112, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_idle_2"]
+atlas = ExtResource("campaign_stun_shield_idle")
+region = Rect2(224, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_idle_3"]
+atlas = ExtResource("campaign_stun_shield_idle")
+region = Rect2(336, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_idle_4"]
+atlas = ExtResource("campaign_stun_shield_idle")
+region = Rect2(448, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_guard_0"]
+atlas = ExtResource("campaign_stun_shield_guard")
+region = Rect2(0, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_guard_1"]
+atlas = ExtResource("campaign_stun_shield_guard")
+region = Rect2(112, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_guard_2"]
+atlas = ExtResource("campaign_stun_shield_guard")
+region = Rect2(224, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_guard_3"]
+atlas = ExtResource("campaign_stun_shield_guard")
+region = Rect2(336, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_guard_4"]
+atlas = ExtResource("campaign_stun_shield_guard")
+region = Rect2(448, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_skill_0"]
+atlas = ExtResource("campaign_stun_shield_skill")
+region = Rect2(0, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_skill_1"]
+atlas = ExtResource("campaign_stun_shield_skill")
+region = Rect2(112, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_skill_2"]
+atlas = ExtResource("campaign_stun_shield_skill")
+region = Rect2(224, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_skill_3"]
+atlas = ExtResource("campaign_stun_shield_skill")
+region = Rect2(336, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_stun_shield_skill_4"]
+atlas = ExtResource("campaign_stun_shield_skill")
+region = Rect2(448, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_sword_idle_0"]
+atlas = ExtResource("campaign_sword_idle")
+region = Rect2(0, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_sword_idle_1"]
+atlas = ExtResource("campaign_sword_idle")
+region = Rect2(112, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_sword_idle_2"]
+atlas = ExtResource("campaign_sword_idle")
+region = Rect2(224, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_sword_idle_3"]
+atlas = ExtResource("campaign_sword_idle")
+region = Rect2(336, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_sword_idle_4"]
+atlas = ExtResource("campaign_sword_idle")
+region = Rect2(448, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_sword_attack_0"]
+atlas = ExtResource("campaign_sword_attack")
+region = Rect2(0, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_sword_attack_1"]
+atlas = ExtResource("campaign_sword_attack")
+region = Rect2(112, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_sword_attack_2"]
+atlas = ExtResource("campaign_sword_attack")
+region = Rect2(224, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_sword_attack_3"]
+atlas = ExtResource("campaign_sword_attack")
+region = Rect2(336, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_sword_attack_4"]
+atlas = ExtResource("campaign_sword_attack")
+region = Rect2(448, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_idle_0"]
+atlas = ExtResource("campaign_greatsword_idle")
+region = Rect2(0, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_idle_1"]
+atlas = ExtResource("campaign_greatsword_idle")
+region = Rect2(112, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_idle_2"]
+atlas = ExtResource("campaign_greatsword_idle")
+region = Rect2(224, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_idle_3"]
+atlas = ExtResource("campaign_greatsword_idle")
+region = Rect2(336, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_idle_4"]
+atlas = ExtResource("campaign_greatsword_idle")
+region = Rect2(448, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_charged_idle_0"]
+atlas = ExtResource("campaign_greatsword_charged_idle")
+region = Rect2(0, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_charged_idle_1"]
+atlas = ExtResource("campaign_greatsword_charged_idle")
+region = Rect2(112, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_charged_idle_2"]
+atlas = ExtResource("campaign_greatsword_charged_idle")
+region = Rect2(224, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_charged_idle_3"]
+atlas = ExtResource("campaign_greatsword_charged_idle")
+region = Rect2(336, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_charged_idle_4"]
+atlas = ExtResource("campaign_greatsword_charged_idle")
+region = Rect2(448, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_attack_0"]
+atlas = ExtResource("campaign_greatsword_attack")
+region = Rect2(0, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_attack_1"]
+atlas = ExtResource("campaign_greatsword_attack")
+region = Rect2(112, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_attack_2"]
+atlas = ExtResource("campaign_greatsword_attack")
+region = Rect2(224, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_attack_3"]
+atlas = ExtResource("campaign_greatsword_attack")
+region = Rect2(336, 0, 112, 80)
+
+[sub_resource type="AtlasTexture" id="campaign_greatsword_attack_4"]
+atlas = ExtResource("campaign_greatsword_attack")
+region = Rect2(448, 0, 112, 80)
+
+[resource]
+animations = [{"frames": [{"duration": 1.2, "texture": SubResource("campaign_unarmed_idle_0")}, {"duration": 1.2, "texture": SubResource("campaign_unarmed_idle_1")}, {"duration": 1.2, "texture": SubResource("campaign_unarmed_idle_2")}, {"duration": 1.2, "texture": SubResource("campaign_unarmed_idle_3")}, {"duration": 1.2, "texture": SubResource("campaign_unarmed_idle_4")}], "loop": true, "name": &"unarmed_idle", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_hurt_0")}, {"duration": 1.2, "texture": SubResource("campaign_hurt_1")}, {"duration": 1.2, "texture": SubResource("campaign_hurt_2")}, {"duration": 1.2, "texture": SubResource("campaign_hurt_3")}, {"duration": 1.2, "texture": SubResource("campaign_hurt_4")}], "loop": false, "name": &"hurt", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_death_0")}, {"duration": 1.2, "texture": SubResource("campaign_death_1")}, {"duration": 1.2, "texture": SubResource("campaign_death_2")}, {"duration": 1.2, "texture": SubResource("campaign_death_3")}, {"duration": 1.2, "texture": SubResource("campaign_death_4")}, {"duration": 1.2, "texture": SubResource("campaign_death_5")}, {"duration": 1.2, "texture": SubResource("campaign_death_6")}, {"duration": 1.2, "texture": SubResource("campaign_death_7")}, {"duration": 1.2, "texture": SubResource("campaign_death_8")}, {"duration": 1.2, "texture": SubResource("campaign_death_9")}], "loop": false, "name": &"death", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_stun_shield_idle_0")}, {"duration": 1.2, "texture": SubResource("campaign_stun_shield_idle_1")}, {"duration": 1.2, "texture": SubResource("campaign_stun_shield_idle_2")}, {"duration": 1.2, "texture": SubResource("campaign_stun_shield_idle_3")}, {"duration": 1.2, "texture": SubResource("campaign_stun_shield_idle_4")}], "loop": true, "name": &"stun_shield_idle", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_stun_shield_guard_0")}, {"duration": 1.2, "texture": SubResource("campaign_stun_shield_guard_1")}, {"duration": 1.2, "texture": SubResource("campaign_stun_shield_guard_2")}, {"duration": 1.2, "texture": SubResource("campaign_stun_shield_guard_3")}, {"duration": 1.2, "texture": SubResource("campaign_stun_shield_guard_4")}], "loop": false, "name": &"stun_shield_guard", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_stun_shield_skill_0")}, {"duration": 1.2, "texture": SubResource("campaign_stun_shield_skill_1")}, {"duration": 1.2, "texture": SubResource("campaign_stun_shield_skill_2")}, {"duration": 1.2, "texture": SubResource("campaign_stun_shield_skill_3")}, {"duration": 1.2, "texture": SubResource("campaign_stun_shield_skill_4")}], "loop": false, "name": &"stun_shield_skill", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_sword_idle_0")}, {"duration": 1.2, "texture": SubResource("campaign_sword_idle_1")}, {"duration": 1.2, "texture": SubResource("campaign_sword_idle_2")}, {"duration": 1.2, "texture": SubResource("campaign_sword_idle_3")}, {"duration": 1.2, "texture": SubResource("campaign_sword_idle_4")}], "loop": true, "name": &"sword_idle", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_sword_attack_0")}, {"duration": 1.2, "texture": SubResource("campaign_sword_attack_1")}, {"duration": 1.2, "texture": SubResource("campaign_sword_attack_2")}, {"duration": 1.2, "texture": SubResource("campaign_sword_attack_3")}, {"duration": 1.2, "texture": SubResource("campaign_sword_attack_4")}], "loop": false, "name": &"sword_attack", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_greatsword_idle_0")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_idle_1")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_idle_2")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_idle_3")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_idle_4")}], "loop": true, "name": &"greatsword_idle", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_greatsword_charged_idle_0")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_charged_idle_1")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_charged_idle_2")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_charged_idle_3")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_charged_idle_4")}], "loop": true, "name": &"greatsword_charged_idle", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_greatsword_charged_idle_0")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_charged_idle_1")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_charged_idle_2")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_charged_idle_3")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_charged_idle_4")}], "loop": false, "name": &"greatsword_windup", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_greatsword_attack_0")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_attack_1")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_attack_2")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_attack_3")}, {"duration": 1.2, "texture": SubResource("campaign_greatsword_attack_4")}], "loop": false, "name": &"greatsword_attack", "speed": 10.0}]

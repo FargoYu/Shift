@@ -1,0 +1,1175 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/crossbow_idle.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/crossbow_load.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/crossbow_loaded_idle.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/crossbow_shoot.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/characters/shared/death.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/greatsword_attack.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/greatsword_charged_idle.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/greatsword_idle.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/greatsword_windup.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/hurt.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/medkit_heal.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/medkit_idle.png" id="12"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/rapier_attack.png" id="13"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/rapier_idle.png" id="14"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/shield_guard.png" id="15"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/shield_idle.png" id="16"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/stun_shield_guard.png" id="17"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/stun_shield_idle.png" id="18"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/sword_attack.png" id="19"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/sword_idle.png" id="20"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/unarmed_idle.png" id="21"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/bow_idle.png" id="campaign_bow_idle"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/bow_shoot.png" id="campaign_bow_shoot"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/staff_idle.png" id="campaign_staff_idle"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/staff_cast.png" id="campaign_staff_cast"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/swap_cast.png" id="campaign_swap_cast"]
+[ext_resource type="Texture2D" path="res://assets/characters/boss_blackhair/ending_death.png" id="campaign_ending_death"]
+
+[sub_resource type="AtlasTexture" id="crossbow_idle_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_idle_1"]
+atlas = ExtResource("1")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_idle_2"]
+atlas = ExtResource("1")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_idle_3"]
+atlas = ExtResource("1")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_idle_4"]
+atlas = ExtResource("1")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_load_0"]
+atlas = ExtResource("2")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_load_1"]
+atlas = ExtResource("2")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_load_2"]
+atlas = ExtResource("2")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_load_3"]
+atlas = ExtResource("2")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_load_4"]
+atlas = ExtResource("2")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_loaded_idle_0"]
+atlas = ExtResource("3")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_loaded_idle_1"]
+atlas = ExtResource("3")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_loaded_idle_2"]
+atlas = ExtResource("3")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_loaded_idle_3"]
+atlas = ExtResource("3")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_loaded_idle_4"]
+atlas = ExtResource("3")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_shoot_0"]
+atlas = ExtResource("4")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_shoot_1"]
+atlas = ExtResource("4")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_shoot_2"]
+atlas = ExtResource("4")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_shoot_3"]
+atlas = ExtResource("4")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="crossbow_shoot_4"]
+atlas = ExtResource("4")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="death_0"]
+atlas = ExtResource("5")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="death_1"]
+atlas = ExtResource("5")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="death_2"]
+atlas = ExtResource("5")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="death_3"]
+atlas = ExtResource("5")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="death_4"]
+atlas = ExtResource("5")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="death_5"]
+atlas = ExtResource("5")
+region = Rect2(280, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="death_6"]
+atlas = ExtResource("5")
+region = Rect2(336, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="death_7"]
+atlas = ExtResource("5")
+region = Rect2(392, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="death_8"]
+atlas = ExtResource("5")
+region = Rect2(448, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="death_9"]
+atlas = ExtResource("5")
+region = Rect2(504, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_attack_0"]
+atlas = ExtResource("6")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_attack_1"]
+atlas = ExtResource("6")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_attack_2"]
+atlas = ExtResource("6")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_attack_3"]
+atlas = ExtResource("6")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_attack_4"]
+atlas = ExtResource("6")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_charged_idle_0"]
+atlas = ExtResource("7")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_charged_idle_1"]
+atlas = ExtResource("7")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_charged_idle_2"]
+atlas = ExtResource("7")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_charged_idle_3"]
+atlas = ExtResource("7")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_charged_idle_4"]
+atlas = ExtResource("7")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_idle_0"]
+atlas = ExtResource("8")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_idle_1"]
+atlas = ExtResource("8")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_idle_2"]
+atlas = ExtResource("8")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_idle_3"]
+atlas = ExtResource("8")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_idle_4"]
+atlas = ExtResource("8")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_windup_0"]
+atlas = ExtResource("9")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_windup_1"]
+atlas = ExtResource("9")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_windup_2"]
+atlas = ExtResource("9")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_windup_3"]
+atlas = ExtResource("9")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="greatsword_windup_4"]
+atlas = ExtResource("9")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="hurt_0"]
+atlas = ExtResource("10")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="hurt_1"]
+atlas = ExtResource("10")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="hurt_2"]
+atlas = ExtResource("10")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="hurt_3"]
+atlas = ExtResource("10")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="hurt_4"]
+atlas = ExtResource("10")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="medkit_heal_0"]
+atlas = ExtResource("11")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="medkit_heal_1"]
+atlas = ExtResource("11")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="medkit_heal_2"]
+atlas = ExtResource("11")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="medkit_heal_3"]
+atlas = ExtResource("11")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="medkit_heal_4"]
+atlas = ExtResource("11")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="medkit_idle_0"]
+atlas = ExtResource("12")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="medkit_idle_1"]
+atlas = ExtResource("12")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="medkit_idle_2"]
+atlas = ExtResource("12")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="medkit_idle_3"]
+atlas = ExtResource("12")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="medkit_idle_4"]
+atlas = ExtResource("12")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="rapier_attack_0"]
+atlas = ExtResource("13")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="rapier_attack_1"]
+atlas = ExtResource("13")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="rapier_attack_2"]
+atlas = ExtResource("13")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="rapier_attack_3"]
+atlas = ExtResource("13")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="rapier_attack_4"]
+atlas = ExtResource("13")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="rapier_idle_0"]
+atlas = ExtResource("14")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="rapier_idle_1"]
+atlas = ExtResource("14")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="rapier_idle_2"]
+atlas = ExtResource("14")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="rapier_idle_3"]
+atlas = ExtResource("14")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="rapier_idle_4"]
+atlas = ExtResource("14")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="shield_guard_0"]
+atlas = ExtResource("15")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="shield_guard_1"]
+atlas = ExtResource("15")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="shield_guard_2"]
+atlas = ExtResource("15")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="shield_guard_3"]
+atlas = ExtResource("15")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="shield_guard_4"]
+atlas = ExtResource("15")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="shield_idle_0"]
+atlas = ExtResource("16")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="shield_idle_1"]
+atlas = ExtResource("16")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="shield_idle_2"]
+atlas = ExtResource("16")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="shield_idle_3"]
+atlas = ExtResource("16")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="shield_idle_4"]
+atlas = ExtResource("16")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="stun_shield_guard_0"]
+atlas = ExtResource("17")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="stun_shield_guard_1"]
+atlas = ExtResource("17")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="stun_shield_guard_2"]
+atlas = ExtResource("17")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="stun_shield_guard_3"]
+atlas = ExtResource("17")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="stun_shield_guard_4"]
+atlas = ExtResource("17")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="stun_shield_idle_0"]
+atlas = ExtResource("18")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="stun_shield_idle_1"]
+atlas = ExtResource("18")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="stun_shield_idle_2"]
+atlas = ExtResource("18")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="stun_shield_idle_3"]
+atlas = ExtResource("18")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="stun_shield_idle_4"]
+atlas = ExtResource("18")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="sword_attack_0"]
+atlas = ExtResource("19")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="sword_attack_1"]
+atlas = ExtResource("19")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="sword_attack_2"]
+atlas = ExtResource("19")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="sword_attack_3"]
+atlas = ExtResource("19")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="sword_attack_4"]
+atlas = ExtResource("19")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="sword_idle_0"]
+atlas = ExtResource("20")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="sword_idle_1"]
+atlas = ExtResource("20")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="sword_idle_2"]
+atlas = ExtResource("20")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="sword_idle_3"]
+atlas = ExtResource("20")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="sword_idle_4"]
+atlas = ExtResource("20")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="unarmed_idle_0"]
+atlas = ExtResource("21")
+region = Rect2(0, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="unarmed_idle_1"]
+atlas = ExtResource("21")
+region = Rect2(56, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="unarmed_idle_2"]
+atlas = ExtResource("21")
+region = Rect2(112, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="unarmed_idle_3"]
+atlas = ExtResource("21")
+region = Rect2(168, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="unarmed_idle_4"]
+atlas = ExtResource("21")
+region = Rect2(224, 0, 56, 40)
+
+[sub_resource type="AtlasTexture" id="campaign_bow_idle_0"]
+atlas = ExtResource("campaign_bow_idle")
+region = Rect2(0, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_bow_idle_1"]
+atlas = ExtResource("campaign_bow_idle")
+region = Rect2(96, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_bow_idle_2"]
+atlas = ExtResource("campaign_bow_idle")
+region = Rect2(192, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_bow_idle_3"]
+atlas = ExtResource("campaign_bow_idle")
+region = Rect2(288, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_bow_idle_4"]
+atlas = ExtResource("campaign_bow_idle")
+region = Rect2(384, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_bow_shoot_0"]
+atlas = ExtResource("campaign_bow_shoot")
+region = Rect2(0, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_bow_shoot_1"]
+atlas = ExtResource("campaign_bow_shoot")
+region = Rect2(96, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_bow_shoot_2"]
+atlas = ExtResource("campaign_bow_shoot")
+region = Rect2(192, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_bow_shoot_3"]
+atlas = ExtResource("campaign_bow_shoot")
+region = Rect2(288, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_bow_shoot_4"]
+atlas = ExtResource("campaign_bow_shoot")
+region = Rect2(384, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_staff_idle_0"]
+atlas = ExtResource("campaign_staff_idle")
+region = Rect2(0, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_staff_idle_1"]
+atlas = ExtResource("campaign_staff_idle")
+region = Rect2(96, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_staff_idle_2"]
+atlas = ExtResource("campaign_staff_idle")
+region = Rect2(192, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_staff_idle_3"]
+atlas = ExtResource("campaign_staff_idle")
+region = Rect2(288, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_staff_idle_4"]
+atlas = ExtResource("campaign_staff_idle")
+region = Rect2(384, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_staff_cast_0"]
+atlas = ExtResource("campaign_staff_cast")
+region = Rect2(0, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_staff_cast_1"]
+atlas = ExtResource("campaign_staff_cast")
+region = Rect2(96, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_staff_cast_2"]
+atlas = ExtResource("campaign_staff_cast")
+region = Rect2(192, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_staff_cast_3"]
+atlas = ExtResource("campaign_staff_cast")
+region = Rect2(288, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_staff_cast_4"]
+atlas = ExtResource("campaign_staff_cast")
+region = Rect2(384, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_swap_cast_0"]
+atlas = ExtResource("campaign_swap_cast")
+region = Rect2(0, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_swap_cast_1"]
+atlas = ExtResource("campaign_swap_cast")
+region = Rect2(96, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_swap_cast_2"]
+atlas = ExtResource("campaign_swap_cast")
+region = Rect2(192, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_swap_cast_3"]
+atlas = ExtResource("campaign_swap_cast")
+region = Rect2(288, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_swap_cast_4"]
+atlas = ExtResource("campaign_swap_cast")
+region = Rect2(384, 0, 96, 64)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_0"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_1"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_2"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_3"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(288, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_4"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(384, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_5"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(480, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_6"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(576, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_7"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(672, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_8"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(768, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_9"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(864, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_10"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(960, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_11"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(1056, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_12"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(1152, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_13"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(1248, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_14"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(1344, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_15"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(1440, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_16"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(1536, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_17"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(1632, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_18"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(1728, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_19"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(1824, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_20"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(1920, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_21"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(2016, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_22"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(2112, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_23"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(2208, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_24"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(2304, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_25"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(2400, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_26"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(2496, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_27"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(2592, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_28"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(2688, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_29"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(2784, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_30"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(2880, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_31"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(2976, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_32"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(3072, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_33"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(3168, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_34"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(3264, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_35"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(3360, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_36"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(3456, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_37"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(3552, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_38"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(3648, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="campaign_ending_death_39"]
+atlas = ExtResource("campaign_ending_death")
+region = Rect2(3744, 0, 96, 96)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("crossbow_idle_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_idle_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_idle_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_idle_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_idle_4")
+}],
+"loop": true,
+"name": &"crossbow_idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("crossbow_load_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_load_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_load_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_load_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_load_4")
+}],
+"loop": false,
+"name": &"crossbow_load",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("crossbow_loaded_idle_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_loaded_idle_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_loaded_idle_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_loaded_idle_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_loaded_idle_4")
+}],
+"loop": true,
+"name": &"crossbow_loaded_idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("crossbow_shoot_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_shoot_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_shoot_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_shoot_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("crossbow_shoot_4")
+}],
+"loop": false,
+"name": &"crossbow_shoot",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("death_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("death_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("death_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("death_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("death_4")
+}, {
+"duration": 1.2,
+"texture": SubResource("death_5")
+}, {
+"duration": 1.2,
+"texture": SubResource("death_6")
+}, {
+"duration": 1.2,
+"texture": SubResource("death_7")
+}, {
+"duration": 1.2,
+"texture": SubResource("death_8")
+}, {
+"duration": 1.2,
+"texture": SubResource("death_9")
+}],
+"loop": false,
+"name": &"death",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("greatsword_attack_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_attack_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_attack_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_attack_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_attack_4")
+}],
+"loop": false,
+"name": &"greatsword_attack",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("greatsword_charged_idle_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_charged_idle_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_charged_idle_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_charged_idle_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_charged_idle_4")
+}],
+"loop": true,
+"name": &"greatsword_charged_idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("greatsword_idle_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_idle_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_idle_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_idle_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_idle_4")
+}],
+"loop": true,
+"name": &"greatsword_idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("greatsword_windup_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_windup_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_windup_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_windup_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("greatsword_windup_4")
+}],
+"loop": false,
+"name": &"greatsword_windup",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("hurt_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("hurt_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("hurt_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("hurt_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("hurt_4")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("medkit_heal_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("medkit_heal_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("medkit_heal_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("medkit_heal_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("medkit_heal_4")
+}],
+"loop": false,
+"name": &"medkit_heal",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("medkit_idle_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("medkit_idle_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("medkit_idle_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("medkit_idle_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("medkit_idle_4")
+}],
+"loop": true,
+"name": &"medkit_idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("rapier_attack_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("rapier_attack_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("rapier_attack_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("rapier_attack_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("rapier_attack_4")
+}],
+"loop": false,
+"name": &"rapier_attack",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("rapier_idle_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("rapier_idle_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("rapier_idle_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("rapier_idle_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("rapier_idle_4")
+}],
+"loop": true,
+"name": &"rapier_idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("shield_guard_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("shield_guard_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("shield_guard_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("shield_guard_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("shield_guard_4")
+}],
+"loop": false,
+"name": &"shield_guard",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("shield_idle_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("shield_idle_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("shield_idle_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("shield_idle_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("shield_idle_4")
+}],
+"loop": true,
+"name": &"shield_idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("stun_shield_guard_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("stun_shield_guard_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("stun_shield_guard_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("stun_shield_guard_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("stun_shield_guard_4")
+}],
+"loop": false,
+"name": &"stun_shield_guard",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("stun_shield_idle_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("stun_shield_idle_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("stun_shield_idle_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("stun_shield_idle_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("stun_shield_idle_4")
+}],
+"loop": true,
+"name": &"stun_shield_idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("sword_attack_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("sword_attack_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("sword_attack_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("sword_attack_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("sword_attack_4")
+}],
+"loop": false,
+"name": &"sword_attack",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("sword_idle_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("sword_idle_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("sword_idle_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("sword_idle_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("sword_idle_4")
+}],
+"loop": true,
+"name": &"sword_idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.2,
+"texture": SubResource("unarmed_idle_0")
+}, {
+"duration": 1.2,
+"texture": SubResource("unarmed_idle_1")
+}, {
+"duration": 1.2,
+"texture": SubResource("unarmed_idle_2")
+}, {
+"duration": 1.2,
+"texture": SubResource("unarmed_idle_3")
+}, {
+"duration": 1.2,
+"texture": SubResource("unarmed_idle_4")
+}],
+"loop": true,
+"name": &"unarmed_idle",
+"speed": 10.0
+},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_bow_idle_0")}, {"duration": 1.2, "texture": SubResource("campaign_bow_idle_1")}, {"duration": 1.2, "texture": SubResource("campaign_bow_idle_2")}, {"duration": 1.2, "texture": SubResource("campaign_bow_idle_3")}, {"duration": 1.2, "texture": SubResource("campaign_bow_idle_4")}], "loop": true, "name": &"bow_idle", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_bow_shoot_0")}, {"duration": 1.2, "texture": SubResource("campaign_bow_shoot_1")}, {"duration": 1.2, "texture": SubResource("campaign_bow_shoot_2")}, {"duration": 1.2, "texture": SubResource("campaign_bow_shoot_3")}], "loop": false, "name": &"bow_windup", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_bow_shoot_3")}], "loop": true, "name": &"bow_charged_idle", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_bow_shoot_3")}, {"duration": 1.2, "texture": SubResource("campaign_bow_shoot_4")}], "loop": false, "name": &"bow_shoot", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_staff_idle_0")}, {"duration": 1.2, "texture": SubResource("campaign_staff_idle_1")}, {"duration": 1.2, "texture": SubResource("campaign_staff_idle_2")}, {"duration": 1.2, "texture": SubResource("campaign_staff_idle_3")}, {"duration": 1.2, "texture": SubResource("campaign_staff_idle_4")}], "loop": true, "name": &"staff_idle", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_staff_cast_0")}, {"duration": 1.2, "texture": SubResource("campaign_staff_cast_1")}, {"duration": 1.2, "texture": SubResource("campaign_staff_cast_2")}, {"duration": 1.2, "texture": SubResource("campaign_staff_cast_3")}, {"duration": 1.2, "texture": SubResource("campaign_staff_cast_4")}], "loop": false, "name": &"staff_cast", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_swap_cast_0")}, {"duration": 1.2, "texture": SubResource("campaign_swap_cast_1")}, {"duration": 1.2, "texture": SubResource("campaign_swap_cast_2")}, {"duration": 1.2, "texture": SubResource("campaign_swap_cast_3")}, {"duration": 1.2, "texture": SubResource("campaign_swap_cast_4")}], "loop": false, "name": &"swap_cast", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_ending_death_0")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_1")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_2")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_3")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_4")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_5")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_6")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_7")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_8")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_9")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_10")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_11")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_12")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_13")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_14")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_15")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_16")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_17")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_18")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_19")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_20")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_21")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_22")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_23")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_24")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_25")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_26")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_27")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_28")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_29")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_30")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_31")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_32")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_33")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_34")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_35")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_36")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_37")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_38")}, {"duration": 1.2, "texture": SubResource("campaign_ending_death_39")}], "loop": false, "name": &"ending_death", "speed": 10.0}]

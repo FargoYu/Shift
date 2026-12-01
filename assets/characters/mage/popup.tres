@@ -1,0 +1,92 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/characters/mage/popup_spawn.png" id="campaign_popup_spawn"]
+[ext_resource type="Texture2D" path="res://assets/characters/mage/popup_idle.png" id="campaign_popup_idle"]
+[ext_resource type="Texture2D" path="res://assets/characters/mage/popup_occupy_button.png" id="campaign_popup_occupy_button"]
+[ext_resource type="Texture2D" path="res://assets/characters/mage/popup_despawn.png" id="campaign_popup_despawn"]
+
+[sub_resource type="AtlasTexture" id="campaign_popup_spawn_0"]
+atlas = ExtResource("campaign_popup_spawn")
+region = Rect2(0, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_spawn_1"]
+atlas = ExtResource("campaign_popup_spawn")
+region = Rect2(45, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_spawn_2"]
+atlas = ExtResource("campaign_popup_spawn")
+region = Rect2(90, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_spawn_3"]
+atlas = ExtResource("campaign_popup_spawn")
+region = Rect2(135, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_spawn_4"]
+atlas = ExtResource("campaign_popup_spawn")
+region = Rect2(180, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_idle_0"]
+atlas = ExtResource("campaign_popup_idle")
+region = Rect2(0, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_idle_1"]
+atlas = ExtResource("campaign_popup_idle")
+region = Rect2(45, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_idle_2"]
+atlas = ExtResource("campaign_popup_idle")
+region = Rect2(90, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_idle_3"]
+atlas = ExtResource("campaign_popup_idle")
+region = Rect2(135, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_idle_4"]
+atlas = ExtResource("campaign_popup_idle")
+region = Rect2(180, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_occupy_button_0"]
+atlas = ExtResource("campaign_popup_occupy_button")
+region = Rect2(0, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_occupy_button_1"]
+atlas = ExtResource("campaign_popup_occupy_button")
+region = Rect2(45, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_occupy_button_2"]
+atlas = ExtResource("campaign_popup_occupy_button")
+region = Rect2(90, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_occupy_button_3"]
+atlas = ExtResource("campaign_popup_occupy_button")
+region = Rect2(135, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_occupy_button_4"]
+atlas = ExtResource("campaign_popup_occupy_button")
+region = Rect2(180, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_despawn_0"]
+atlas = ExtResource("campaign_popup_despawn")
+region = Rect2(0, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_despawn_1"]
+atlas = ExtResource("campaign_popup_despawn")
+region = Rect2(45, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_despawn_2"]
+atlas = ExtResource("campaign_popup_despawn")
+region = Rect2(90, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_despawn_3"]
+atlas = ExtResource("campaign_popup_despawn")
+region = Rect2(135, 0, 45, 30)
+
+[sub_resource type="AtlasTexture" id="campaign_popup_despawn_4"]
+atlas = ExtResource("campaign_popup_despawn")
+region = Rect2(180, 0, 45, 30)
+
+[resource]
+animations = [{"frames": [{"duration": 1.2, "texture": SubResource("campaign_popup_spawn_0")}, {"duration": 1.2, "texture": SubResource("campaign_popup_spawn_1")}, {"duration": 1.2, "texture": SubResource("campaign_popup_spawn_2")}, {"duration": 1.2, "texture": SubResource("campaign_popup_spawn_3")}, {"duration": 1.2, "texture": SubResource("campaign_popup_spawn_4")}], "loop": false, "name": &"spawn", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_popup_idle_0")}, {"duration": 1.2, "texture": SubResource("campaign_popup_idle_1")}, {"duration": 1.2, "texture": SubResource("campaign_popup_idle_2")}, {"duration": 1.2, "texture": SubResource("campaign_popup_idle_3")}, {"duration": 1.2, "texture": SubResource("campaign_popup_idle_4")}], "loop": true, "name": &"idle", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_popup_occupy_button_0")}, {"duration": 1.2, "texture": SubResource("campaign_popup_occupy_button_1")}, {"duration": 1.2, "texture": SubResource("campaign_popup_occupy_button_2")}, {"duration": 1.2, "texture": SubResource("campaign_popup_occupy_button_3")}, {"duration": 1.2, "texture": SubResource("campaign_popup_occupy_button_4")}], "loop": false, "name": &"occupy_button", "speed": 10.0},
+{"frames": [{"duration": 1.2, "texture": SubResource("campaign_popup_despawn_0")}, {"duration": 1.2, "texture": SubResource("campaign_popup_despawn_1")}, {"duration": 1.2, "texture": SubResource("campaign_popup_despawn_2")}, {"duration": 1.2, "texture": SubResource("campaign_popup_despawn_3")}, {"duration": 1.2, "texture": SubResource("campaign_popup_despawn_4")}], "loop": false, "name": &"despawn", "speed": 10.0}]

@@ -14,22 +14,35 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 [application]
 
-config/name="SHIFT"
-run/main_scene="res://scenes/battle.tscn"
+config/name="SHIFT v0.8"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="SHIFT/Game"
+config/custom_user_dir_name.editor="SHIFT/Editor"
+config/version="0.8"
+config/icon="res://assets/ui/game_icon.png"
+run/main_scene="res://scenes/campaign.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[autoload]
+
+GameCursor="*res://scripts/game_cursor.gd"
+MenuAudio="*res://scripts/menu_audio.gd"
 
 [display]
 
-window/size/viewport_width=160
-window/size/viewport_height=120
-window/size/resizable=false
+window/size/viewport_width=960
+window/size/viewport_height=640
 window/size/window_width_override=1280
-window/size/window_height_override=960
-window/stretch/mode="viewport"
-window/stretch/scale_mode="integer"
+window/size/window_height_override=853
+window/stretch/mode="canvas_items"
+
+[gui]
+
+theme/custom_font="res://assets/fonts/shift_pixel.tres"
 
 [rendering]
 
+textures/canvas_textures/default_texture_filter=0
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
-environment/defaults/default_clear_color=Color(0.607843, 0.678431, 0.717647, 1)
+environment/defaults/default_clear_color=Color(0.913725, 0.913725, 0.894118, 1)
